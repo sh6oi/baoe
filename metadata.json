@@ -1,0 +1,6 @@
+{
+  "name": "شاشة بلكس",
+  "description": "منصة عربية عصرية داكنة لاستكشاف الأفلام والمسلسلات المتاحة للمشاهدة على Plex تلقائياً عبر TMDB API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
